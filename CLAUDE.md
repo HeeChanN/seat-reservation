@@ -105,7 +105,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/seat_reservation
     username: testuser
-    password: test13579
+    password: Test13579
 ```
 
 Schema initialization uses SQL scripts (not Flyway). Create the database and run initialization scripts manually:

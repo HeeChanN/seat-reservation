@@ -6,6 +6,8 @@ build/
 !**/src/test/**/build/
 PRD.md
 TASK_LIST.md
+EXPERIMENT_GUIDE.md
+REPORT.md
 
 ### STS ###
 .apt_generated
@@ -37,3 +39,6 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Windows artifacts ###
+nul

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(timeout 30 ./gradlew:*)",
+      "Bash(./gradlew clean build:*)",
+      "Bash(mysql --version:*)",
+      "Bash(mysql:*)",
+      "Bash(./gradlew test:*)",
+      "Bash(findstr:*)",
+      "Bash(./gradlew bootRun)",
+      "Bash(timeout /t 30)",
+      "Bash(curl:*)",
+      "Bash(ping:*)"
+    ]
+  }
+}

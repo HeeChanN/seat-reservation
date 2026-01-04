@@ -1,0 +1,48 @@
+spring:
+  application:
+    name: seat-reservation
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/seat_reservation
+    username: testuser
+    password: Test13579
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when-authorized
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %5p [%15.15t] [%X{requestId:-}] %-40.40logger{39} : %m%n"
+  level:
+    com.example.seat_reservation: DEBUG
+    org.springframework.web: INFO
+    org.hibernate: INFO
+
+scheduler:
+  ttl-expiration:
+    fixed-delay: 10000  # 10 seconds
+    initial-delay: 5000  # 5 seconds
+  idempotency-cleanup:
+    cron: "0 0 * * * *"  # Every hour
